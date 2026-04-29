@@ -3,30 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Perez | DJ - Baile Funk, Megafunk e House | Contrate para Eventos</title>
-    <meta name="description" content="Perez é DJ e produtor desde 2015, misturando eletrônica com funk brasileiro. Baile Funk, Megafunk e House. Já tocou para mais de 20 mil pessoas. Festa autoral Farofa do Perez. Contrate para eventos." />
-    <meta name="keywords" content="Perez, DJ Perez, Baile Funk, Megafunk, House, DJ Brasil, contratação DJ, Farofa do Perez, Maestrum, Ludmilla, Luísa Sonza" />
-    <meta name="author" content="Perez" />
-    <meta name="robots" content="index, follow" />
+    <title>Perez | Engenheiro, Inventor e DJ - Música + Robótica | Contrate para Eventos</title>
     <meta name="theme-color" content="#DA6E26" />
-    <link rel="canonical" href="https://hperezz.github.io/perez/" />
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:title" content="Perez | DJ - Baile Funk, Megafunk e House" />
-    <meta property="og:description" content="DJ e produtor desde 2015. Eletrônica + funk brasileiro. Já tocou para +20 mil pessoas. Festa Farofa do Perez. Contrate para eventos." />
-    <meta property="og:url" content="https://hperezz.github.io/perez/" />
-    <meta property="og:image" content="https://hperezz.github.io/perez/media/hero.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:site_name" content="Perez DJ" />
-
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Perez | DJ - Baile Funk, Megafunk e House" />
-    <meta name="twitter:description" content="DJ e produtor desde 2015. Eletrônica + funk brasileiro. Já tocou para +20 mil pessoas. Contrate para eventos." />
-    <meta name="twitter:image" content="https://hperezz.github.io/perez/media/hero.jpg" />
 
     <link rel="icon" href="media/icon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -170,40 +148,52 @@
         opacity: 0;
       }
 
-      /* Mini Takes – touch-friendly for mobile */
-      .perf-card {
-        touch-action: manipulation;
-        -webkit-tap-highlight-color: transparent;
+      /* Section variants: same layout, distinct personalities */
+      .section-mocawave {
+        background:
+          radial-gradient(140% 100% at 15% 0%, rgba(218, 110, 38, 0.12) 0%, rgba(7, 7, 7, 0) 55%),
+          #070707;
       }
-      .perf-play {
-        touch-action: manipulation;
-        cursor: pointer;
-        -webkit-tap-highlight-color: transparent;
+      .section-mocawave .section-kicker {
+        background: rgba(218, 110, 38, 0.14);
+        color: #ffd56a;
+      }
+
+      .section-cientifica {
+        background:
+          radial-gradient(110% 90% at 85% 10%, rgba(255, 255, 255, 0.07) 0%, rgba(9, 9, 9, 0) 58%),
+          #090909;
+      }
+      .section-cientifica .section-kicker {
+        background: rgba(255, 255, 255, 0.08);
+        color: #f2f2f2;
+      }
+      .section-cientifica .paper-cta {
+        border-color: rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.03);
+      }
+      .section-cientifica .paper-cta:hover {
+        background: rgba(255, 255, 255, 0.11);
+      }
+
+      .section-tech {
+        background:
+          radial-gradient(130% 110% at 50% 0%, rgba(218, 110, 38, 0.09) 0%, rgba(6, 6, 6, 0) 62%),
+          #060606;
+      }
+      .section-tech .section-kicker {
+        background: rgba(218, 110, 38, 0.1);
+        color: #f7c95b;
+      }
+      .section-tech .tech-card {
+        border-color: rgba(218, 110, 38, 0.25);
+        background: linear-gradient(160deg, rgba(218, 110, 38, 0.08), rgba(255, 255, 255, 0.03));
+      }
+      .section-tech .tech-card:hover {
+        border-color: rgba(218, 110, 38, 0.45);
       }
     </style>
 
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Perez",
-      "jobTitle": "DJ e Produtor Musical",
-      "description": "DJ e produtor desde 2015. Mistura eletrônica com funk brasileiro (Baile Funk, Megafunk, House). Já tocou para mais de 20 mil pessoas em festivais e clubes.",
-      "url": "https://hperezz.github.io/perez",
-      "sameAs": [
-        "https://www.instagram.com/perezdjj/",
-        "https://open.spotify.com/intl-pt/artist/4c7thj2m8N9Aj2IWGsqMpO",
-        "https://soundcloud.com/perezzzzzzz",
-        "https://www.youtube.com/@HenriquePerezGomes"
-      ],
-      "knowsAbout": ["Baile Funk", "Megafunk", "House", "música eletrônica", "DJ"],
-      "performerIn": {
-        "@type": "Event",
-        "name": "Farofa do Perez"
-      }
-    }
-    </script>
   </head>
   <body>
     <div class="bg-black text-white min-h-screen selection:bg-brand-red selection:text-white">
@@ -227,8 +217,9 @@
 
           <!-- Logo centered -->
           <div class="relative z-20 flex items-center justify-center px-6">
-            <h1 class="sr-only">Perez - DJ de Baile Funk, Megafunk e House</h1>
-            <img src="media/logo.png" alt="Perez - DJ Baile Funk, Megafunk e House" class="hero-entrance max-w-[min(90vw,28rem)] w-full h-auto object-contain" />
+            <h1 class="sr-only">Perez - Engenheiro, inventor e DJ</h1>
+            <img src="media/logo.png" alt="Perez - Engenheiro, inventor e DJ" class="hero-entrance max-w-[min(90vw,28rem)] w-full h-auto object-contain" />
+
           </div>
 
           <!-- Scroll Indicator -->
@@ -255,8 +246,7 @@
               <!-- Video (esquerda) -->
               <div class="relative w-full max-w-[320px] md:max-w-[450px] lg:max-w-[600px] aspect-[3/4] group order-2 md:order-1">
                 <video id="aftermovie-video" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" playsinline loop muted preload="auto">
-                  <source src="media/videos/02.mp4" type="video/mp4" /> 
-                  <!-- <source src="media/15.mp4" type="video/quicktime" /> -->
+                  <source src="media/Miami_Bass_Story_MAESTRUM.mp4" type="video/mp4" />
                 </video>
 
                 <div id="aftermovie-overlay" class="absolute inset-0 bg-black/40 flex items-center justify-center transition-opacity duration-300 opacity-100">
@@ -273,10 +263,8 @@
               <!-- Título (direita) -->
               <div class="flex flex-col items-start justify-center gap-4 md:pl-6 order-1 md:order-2">
                 <h3 class="text-3xl md:text-5xl lg:text-6xl font-mono font-semibold uppercase tracking-[0.35em] text-transparent bg-clip-text bg-gradient-to-r from-brand-yellow via-brand-red to-white italic skew-x-6">
-Baile Funk & Mega & House                </h3>
-                <p class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-brand-red/60 bg-white/5 backdrop-blur-sm text-[0.7rem] md:text-xs text-gray-200 font-mono tracking-[0.25em] uppercase">
-                  À Lá Perez
-                </p>
+Tech & Music                </h3>
+
               </div>
             </div>
           </div>
@@ -290,39 +278,377 @@ Baile Funk & Mega & House                </h3>
                         <div class="absolute -left-20 bottom-0 w-[500px] h-[500px] bg-brand-red blur-[150px] opacity-40 rounded-full pointer-events-none"></div>
               
                         <div class="container mx-auto px-4 md:px-6 relative z-10">
-                          <div class="max-w-4xl mx-auto text-center md:text-left">
+                          <div class="max-w-6xl mx-auto">
                             <div class="reveal">
                               <span class="inline-block px-3 py-1 bg-black/20 text-white/80 text-sm font-sans tracking-widest uppercase mb-6 backdrop-blur-sm">
-                                A Jornada
+                                Tecnologia & Música
                               </span>
                             </div>
-              
+
                             <div class="reveal" data-delay="0.2">
                               <h2 class="text-3xl md:text-5xl lg:text-6xl font-display font-bold text-white leading-tight mb-8">
-                             Conheça Perez</h2>
+                                Do berço pro drop
+                              </h2>
                             </div>
-              
+
                             <div class="reveal" data-delay="0.4">
-                              <div class="grid md:grid-cols-2 gap-12 font-sans text-lg text-white/90 leading-relaxed">
-                                <p>                           Desde 2015 constrói uma identidade sonora própria ao <i><b>unir a eletrônica com o funk brasileiro</b></i>, muito antes dessa fusão ganhar o espaço e o reconhecimento que tem hoje. Seu trabalho tem como base a releitura de funks nostálgicos, combinados com <i><b>house</b></i>, resultando em sets cheios de identidade.
-                                </p>
-                                <p>
-                                  Mesmo em line-ups com grandes nomes da música nacional, Perez se destaca pelo seu som único, pela leitura de pista precisa e por uma <i><b>presença de palco</b></i>, capaz de conectar <b><i>públicos diversos</i></b> sem perder sua essência.
-                                  <br /><br />
-                                            </p>
-                                <p>
-                                  Seu público é <b><i>orgânico</i></b>, sem segredos, construído de forma gradual ao longo dos anos. O crescimento do público acompanha diretamente sua evolução musical e artística. Essa <b><i>conexão genuína</i></b> se reflete tanto nas pistas quanto fora delas, sendo memorável em cada apresentação.
-                                </p>
-                                <p>
-                                  Ao longo da carreira, já fez a pista ferver para mais de <b><i>20 mil pessoas</i></b>, dividindo o palco com nomes como Ludmilla, Nando Reis, Luísa Sonza, entre outros grandes artistas da cena nacional.
-      
-      Seu som já tomou conta de alguns dos clubs mais respeitados do Brasil, como Anzuclub, CAOS, Café de La Musique e Sirena (Porto Seguro), além de muitos outros grandes festivais.
-                                </p>
+                              <div class="grid md:grid-cols-2 gap-12 items-center">
+                                <div class="space-y-5 font-sans text-lg text-white/90 leading-relaxed">
+                                  <p>
+                                    Fascinado por música eletrônica desde cedo, Perez sempre se manteve próximo com a música e a tecnologia.
+                                  </p>
+                                  <p>
+                                   Em quanto levantava inspirações para seu projeto músical, trabalhou com <b>Drones Autonomos</b> e <b>Robótica</b>. Cofundou a <b>Lumo Robotics</b>, uma startup de robótica que levantou milhões de reais em investimento e agora atua no Brasil inteiro.
+                                  </p>
+                                  <p>
+Logo após, começou a construção de pesquisa para tecnologias dentro de música e processamento de sinais digitais. Sua primeira contribuição científica foi um artigo sobre detecção de tom usando <a href="https://arxiv.org/abs/2505.17259v1" target="_blank" rel="noopener noreferrer"><b>chromagram</b></a> (arXiv)</a>
+                                  </p>
+                                  <p>
+                                    Em seguida, começou a construir seu primeiro projeto comercial: <b>Maestrum.io</b>, um software que transforma movimentos da mão em música.
+                                  </p>
+                                  <p>
+                                    Em 2026, Perez lançou o <b>Mocawave Player</b>, um player de música que mostra suas cores, waveforms, tom, bpm, em uma velocidade estratosféricamente mais rápida do que qualquer outro player (Rekordbox, MixedInKey, etc..). Em poucos dias se tornou o terceiro app mais baixado no Apple Store em música.
+                                  </p>
+                                </div>
+
+                                <div class="relative">
+                                  <div class="absolute -inset-3 border border-brand-yellow/30 -z-10 -translate-x-3 translate-y-3"></div>
+                                  <img
+                                    src="media/bio/foto_pequeno.jpg"
+                                    alt="Perez em robótica"
+                                    class="w-full h-[28rem] md:h-[32rem] object-cover grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl shadow-black/60 rounded-2xl"
+                                    loading="lazy"
+                                  />
+                                </div>
                               </div>
                             </div>
                           </div>
                         </div>
                       </section>
+
+                      <!-- ==================== MAESTRUM (SESSÃO SEPARADA) ==================== -->
+                      <section id="maestrum" class="py-24 bg-[#0a0a0a] border-y border-white/5 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-red/10 via-black to-transparent opacity-70 pointer-events-none"></div>
+
+                        <div class="container mx-auto px-4 md:px-6 relative z-10">
+                          <div class="max-w-6xl mx-auto">
+                            <div class="reveal">
+                              <div class="flex flex-col md:flex-row items-end justify-between gap-8 mb-14">
+                                <div>
+                                  <span class="inline-block px-3 py-1 bg-brand-red/10 text-brand-yellow text-xs font-sans tracking-[0.2em] uppercase">
+                                    Maestrum
+                                  </span>
+                                  <h2 class="text-4xl md:text-6xl font-display font-bold text-white mt-4 leading-[0.95]">
+                                    Inventou o Maestrum
+                                  </h2>
+                                </div>
+                                <p class="text-gray-400 font-sans text-lg max-w-md md:text-right">
+                                  Um software que transforma os movimentos da sua mão em música.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="reveal" data-delay="0.2">
+                              <div class="grid md:grid-cols-2 gap-12 items-center">
+                                <div class="space-y-5 font-sans text-lg text-white/90 leading-relaxed">
+                                  <img
+                                    src="media/maestrum/logotipo.svg"
+                                    alt="Maestrum"
+                                    class="h-12 md:h-14 w-auto"
+                                    loading="lazy"
+                                  />
+
+                                  <div class="space-y-3">
+                                    <h3 class="text-lg md:text-xl font-display font-bold text-white">Inventou o Maestrum</h3>
+                                    <p>
+                                      O Perez criou o Maestrum para transformar movimento em som: uma ideia que nasce de pesquisa e vira um instrumento visível, tocável e musical.
+                                    </p>
+                                  </div>
+
+                                  <div class="space-y-3 pt-2">
+                                    <h3 class="text-lg md:text-xl font-display font-bold text-white">O que é o Maestrum</h3>
+                                    <p>
+                                      Maestrum transforma seus movimentos em música: ele acompanha sua mão e traduz gestos em controle para você criar e tocar com mais expressão.
+                                    </p>
+                                    <p>
+                                      Você usa isso junto com suas DAWs  para fazer performances mais autorais e diferentes a cada apresentação.
+                                    </p>
+                                  </div>
+
+                                  <div class="flex flex-wrap gap-3 pt-2">
+                                    <span class="inline-flex items-center px-4 py-2 rounded-full border border-brand-red/60 bg-white/5 backdrop-blur-sm text-xs text-gray-200 font-mono tracking-[0.22em] uppercase">
+                                      Movimentos em música
+                                    </span>
+                                    <span class="inline-flex items-center px-4 py-2 rounded-full border border-brand-red/60 bg-white/5 backdrop-blur-sm text-xs text-gray-200 font-mono tracking-[0.22em] uppercase">
+                                      Criatividade
+                                    </span>
+                                    <span class="inline-flex items-center px-4 py-2 rounded-full border border-brand-red/60 bg-white/5 backdrop-blur-sm text-xs text-gray-200 font-mono tracking-[0.22em] uppercase">
+                                      Performance ao vivo
+                                    </span>
+                                  </div>
+
+                                  <div class="flex flex-wrap items-center gap-3 pt-4">
+                                    <a
+                                      href="https://maestrum.io/"
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 backdrop-blur-sm text-white font-semibold transition-all duration-300"
+                                    >
+                                      Ver no maestrum.io
+                                      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M7 17L17 7" />
+                                        <path d="M7 7h10v10" />
+                                      </svg>
+                                    </a>
+                                  </div>
+                                </div>
+
+                                <div class="relative">
+                                  <div class="absolute -inset-3 border border-brand-yellow/30 -z-10 -translate-x-3 translate-y-3"></div>
+                                  <div class="aspect-video rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl shadow-black/40">
+                                    <iframe
+                                      class="w-full h-full"
+                                      src="https://www.youtube.com/embed/8XGvAGfeQHI?rel=0&modestbranding=1"
+                                      title="Maestrum demo"
+                                      loading="lazy"
+                                      frameborder="0"
+                                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                      allowfullscreen
+                                    ></iframe>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </section>
+
+                      <!-- ==================== MOCAWAVE ==================== -->
+                      <section id="mocawave" class="section-mocawave py-24 border-y border-white/5 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-red/10 via-black to-transparent opacity-60 pointer-events-none"></div>
+
+                        <div class="container mx-auto px-4 md:px-6 relative z-10">
+                          <div class="max-w-6xl mx-auto">
+                            <div class="reveal">
+                              <div class="flex flex-col md:flex-row items-end justify-between gap-8 mb-14">
+                                <div>
+                                  <span class="section-kicker inline-block px-3 py-1 text-xs font-sans tracking-[0.2em] uppercase">
+                                    Mocawave
+                                  </span>
+                                  <h2 class="text-4xl md:text-6xl font-display font-bold text-white mt-4 leading-[0.95]">
+                                    Criou o Mocawave
+                                  </h2>
+                                </div>
+                                <p class="text-gray-400 font-sans text-lg max-w-md md:text-right">
+                                  Simples como o QuickTime, com recursos de análise no nível de softwares profissionais.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="reveal" data-delay="0.2">
+                              <div class="grid md:grid-cols-2 gap-12 items-start">
+                                <div class="grid gap-6">
+                                  <div class="relative">
+                                    <div class="absolute -inset-2 border border-brand-yellow/30 -z-10 -translate-x-2 translate-y-2"></div>
+                                    <img
+                                      src="media/projects/foto_mocawave_1.png"
+                                      alt="Interface do Mocawave"
+                                      class="w-full rounded-2xl border border-white/10 bg-black/50 shadow-2xl shadow-black/40"
+                                      loading="lazy"
+                                    />
+                                  </div>
+
+                                  <div class="relative">
+                                    <div class="absolute -inset-2 border border-brand-yellow/20 -z-10 translate-x-2 -translate-y-2"></div>
+                                    <img
+                                      src="media/projects/foto_mocawave_apple_store.jpeg"
+                                      alt="Mocawave em destaque na Apple Store Música"
+                                      class="w-full rounded-2xl border border-white/10 bg-black/50 shadow-2xl shadow-black/40"
+                                      loading="lazy"
+                                    />
+                                  </div>
+                                </div>
+
+                                <div class="space-y-5 font-sans text-lg text-white/90 leading-relaxed">
+                                  <div class="space-y-3">
+                                    <h3 class="text-lg md:text-xl font-display font-bold text-white">O que é o Mocawave</h3>
+                                    <p>
+                                      O Mocawave é um player para macOS que ficou entre os 3 apps de música mais baixados na Apple Store em pouco tempo após o lançamento.
+                                    </p>
+                                    <p>
+                                      Ele exibe funções como tom, BPM e waveform em velocidade extremamente rápida, superando o fluxo de ferramentas como Mixed In Key e Rekordbox.
+                                    </p>
+                                    <p>
+                                      A proposta é unir simplicidade e potência: tão simples de usar quanto o QuickTime, mas com recursos avançados de análise semelhantes aos do Rekordbox.
+                                    </p>
+                                  </div>
+
+                                  <div class="flex flex-wrap gap-3 pt-2">
+                                    <span class="inline-flex items-center px-4 py-2 rounded-full border border-brand-red/60 bg-white/5 backdrop-blur-sm text-xs text-gray-200 font-mono tracking-[0.22em] uppercase">
+                                      Top 3 Apple Store
+                                    </span>
+                                    <span class="inline-flex items-center px-4 py-2 rounded-full border border-brand-red/60 bg-white/5 backdrop-blur-sm text-xs text-gray-200 font-mono tracking-[0.22em] uppercase">
+                                      Tom, BPM e Waveform
+                                    </span>
+                                    <span class="inline-flex items-center px-4 py-2 rounded-full border border-brand-red/60 bg-white/5 backdrop-blur-sm text-xs text-gray-200 font-mono tracking-[0.22em] uppercase">
+                                      Velocidade extrema
+                                    </span>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </section>
+
+                      <!-- ==================== CONTRIBUIÇÕES CIENTÍFICAS ==================== -->
+                      <section id="contribuicoes-cientificas" class="section-cientifica py-24 border-y border-white/5 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-red/10 via-black to-transparent opacity-60 pointer-events-none"></div>
+
+                        <div class="container mx-auto px-4 md:px-6 relative z-10">
+                          <div class="max-w-6xl mx-auto">
+                            <div class="reveal">
+                              <div class="flex flex-col md:flex-row items-end justify-between gap-8 mb-14">
+                                <div>
+                                  <span class="section-kicker inline-block px-3 py-1 text-xs font-sans tracking-[0.2em] uppercase">
+                                    Pesquisa
+                                  </span>
+                                  <h2 class="text-4xl md:text-6xl font-display font-bold text-white mt-4 leading-[0.95]">
+                                    Contribuições científicas
+                                  </h2>
+                                </div>
+                                <p class="text-gray-400 font-sans text-lg max-w-md md:text-right">
+                                  Pesquisa aplicada para transformar teoria musical em tecnologia útil no dia a dia.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="reveal" data-delay="0.2">
+                              <div class="max-w-3xl">
+                                <div class="space-y-5 font-sans text-lg text-white/90 leading-relaxed">
+                                  <div class="space-y-3">
+                                    <h3 class="text-lg md:text-xl font-display font-bold text-white">Artigo publicado no arXiv</h3>
+                                    <p>
+                                      <b>Understanding the Algorithm Behind Audio Key Detection</b> é a primeira contribuição científica, explicando a detecção de tom em áudio com base em chromagram.
+                                    </p>
+                                  </div>
+
+                                  <a
+                                    href="https://arxiv.org/abs/2505.17259v1"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="paper-cta inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl border backdrop-blur-sm text-white font-semibold transition-all duration-300"
+                                  >
+                                    Ler "Understanding the Algorithm Behind Audio Key Detection"
+                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                      <path d="M7 17L17 7" />
+                                      <path d="M7 7h10v10" />
+                                    </svg>
+                                  </a>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </section>
+
+                      <!-- ==================== PROJETOS TECH FORA DA MÚSICA ==================== -->
+                      <section id="projetos-tech" class="section-tech py-24 border-y border-white/5 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-red/10 via-black to-transparent opacity-60 pointer-events-none"></div>
+
+                        <div class="container mx-auto px-4 md:px-6 relative z-10">
+                          <div class="max-w-6xl mx-auto">
+                            <div class="reveal">
+                              <div class="flex flex-col md:flex-row items-end justify-between gap-8 mb-14">
+                                <div>
+                                  <span class="section-kicker inline-block px-3 py-1 text-xs font-sans tracking-[0.2em] uppercase">
+                                    Tecnologia
+                                  </span>
+                                  <h2 class="text-4xl md:text-6xl font-display font-bold text-white mt-4 leading-[0.95]">
+                                    Projetos tech fora da música
+                                  </h2>
+                                </div>
+                                <p class="text-gray-400 font-sans text-lg max-w-md md:text-right">
+                                  Iniciativas de engenharia em robótica e sistemas autônomos além do universo musical.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-8" data-delay="0.2">
+                              <article class="tech-card border rounded-2xl p-7 md:p-8 backdrop-blur-sm transition-colors duration-300">
+                                <h3 class="text-2xl md:text-3xl font-display font-bold text-white">Lumo Robotics</h3>
+                                <p class="text-gray-300 mt-4 font-sans leading-relaxed">
+                                  Cofundador de uma empresa de robótica que atua no Brasil inteiro, levando soluções no setor de solar em todos os estados do Brasil.
+                                </p>
+                              </article>
+
+                              <article class="tech-card border rounded-2xl p-7 md:p-8 backdrop-blur-sm transition-colors duration-300">
+                                <h3 class="text-2xl md:text-3xl font-display font-bold text-white">Black Bee Autonomous Drones</h3>
+                                <p class="text-gray-300 mt-4 font-sans leading-relaxed">
+                                  Equipe de construção de drones autônomos, com foco no desenvolvimento de sistemas aéreos inteligentes.
+                                </p>
+                              </article>
+                            </div>
+                          </div>
+                        </div>
+                      </section>
+
+                      <!-- ==================== PROJETOS EM DESENVOLVIMENTO ==================== -->
+                      <section id="projetos-em-desenvolvimento" class="py-24 bg-[#080808] border-y border-white/5 relative overflow-hidden">
+                        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-red/10 via-black to-transparent opacity-60 pointer-events-none"></div>
+
+                        <div class="container mx-auto px-4 md:px-6 relative z-10">
+                          <div class="max-w-6xl mx-auto">
+                            <div class="reveal">
+                              <div class="flex flex-col md:flex-row items-end justify-between gap-8 mb-14">
+                                <div>
+                                  <span class="inline-block px-3 py-1 bg-brand-red/10 text-brand-yellow text-xs font-sans tracking-[0.2em] uppercase">
+                                    Em construção
+                                  </span>
+                                  <h2 class="text-4xl md:text-6xl font-display font-bold text-white mt-4 leading-[0.95]">
+                                    Projetos em desenvolvimento
+                                  </h2>
+                                </div>
+                                <p class="text-gray-400 font-sans text-lg max-w-md md:text-right">
+                                  Produtos em andamento para acelerar criação e distribuição no ecossistema musical.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-8" data-delay="0.2">
+                              <article class="bg-white/5 border border-white/10 rounded-2xl p-7 md:p-8 backdrop-blur-sm">
+                                <div class="flex items-center justify-between gap-4">
+                                  <h3 class="text-2xl md:text-3xl font-display font-bold text-white">GateTune</h3>
+                                  <span class="inline-flex items-center px-3 py-1 rounded-full border border-brand-red/60 bg-brand-red/10 text-xs text-brand-yellow font-mono tracking-[0.18em] uppercase">
+                                    Em andamento
+                                  </span>
+                                </div>
+                                <p class="text-gray-300 mt-4 font-sans leading-relaxed">
+                                  Um gate para download de música.
+                                </p>
+                                <p class="text-gray-400 mt-3 font-sans leading-relaxed">
+                                  Um serviço de download de músicas para outros DJs, com uma camada a mais de controle e por um preço menor do que concorrentes como o Hypeddit.
+                                </p>
+                              </article>
+
+                              <article class="bg-white/5 border border-white/10 rounded-2xl p-7 md:p-8 backdrop-blur-sm">
+                                <div class="flex items-center justify-between gap-4">
+                                  <h3 class="text-2xl md:text-3xl font-display font-bold text-white">BAIlarino</h3>
+                                  <span class="inline-flex items-center px-3 py-1 rounded-full border border-brand-red/60 bg-brand-red/10 text-xs text-brand-yellow font-mono tracking-[0.18em] uppercase">
+                                    Em andamento
+                                  </span>
+                                </div>
+                                <p class="text-gray-300 mt-4 font-sans leading-relaxed">
+                                  Construção de funk brasileiro com inteligência artificial.
+                                </p>
+                                <p class="text-gray-400 mt-3 font-sans leading-relaxed">
+Uma IA focada em construção de funk brasileiro para suprir a necessidade que outras IAs generalistas ainda não são especialistas.</p>
+                              </article>
+                            </div>
+                          </div>
+                        </div>
+                      </section>
+
         <!-- ==================== GALLERY ==================== -->
         <section id="gallery" class="py-24 bg-black relative">
           <div class="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-brand-wine/10 to-transparent pointer-events-none"></div>
@@ -330,8 +656,11 @@ Baile Funk & Mega & House                </h3>
           <div class="container mx-auto px-4 md:px-6 relative z-10">
             <div class="reveal">
               <h2 class="text-4xl md:text-7xl font-display font-bold text-white mb-16 text-right uppercase tracking-tighter opacity-90">
-                CONTROLE DE PISTA
+                VALIDAÇÃO NA PISTA
               </h2>
+              <p class="text-gray-400 font-sans text-base md:text-lg text-right max-w-3xl ml-auto -mt-8 mb-10 leading-relaxed">
+                por trás de muita técnologia diária sendo desenvolvida, há uma validação nos finais de semana de cada tecnologia desenvolvida em festas grandes pelo projeto @perezdjj
+              </p>
             </div>
 
             <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
@@ -384,254 +713,92 @@ Baile Funk & Mega & House                </h3>
           </div>
         </section>
 
+        <!-- ==================== SOBRE O WORKSHOP ==================== -->
+        <section id="sobre-workshop" class="py-24 bg-[#070707] border-y border-white/5 relative overflow-hidden">
+          <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-brand-red/10 via-black to-transparent opacity-60 pointer-events-none"></div>
+
+          <div class="container mx-auto px-4 md:px-6 relative z-10">
+            <div class="max-w-6xl mx-auto">
+              <div class="reveal">
+                <div class="flex flex-col md:flex-row items-end justify-between gap-8 mb-14">
+                  <div>
+                    <span class="inline-block px-3 py-1 bg-brand-red/10 text-brand-yellow text-xs font-sans tracking-[0.2em] uppercase">
+                      Workshop
+                    </span>
+                    <h2 class="text-4xl md:text-6xl font-display font-bold text-white mt-4 leading-[0.95]">
+                      Sobre o workshop
+                    </h2>
+                  </div>
+                  <p class="text-gray-400 font-sans text-lg max-w-2xl md:text-right">
+                    O workshop sera sobre integracao de novas ferramentas de IA na musica: por que essa e a melhor ferramenta, casos de uso e demonstracoes praticas.
+                  </p>
+                </div>
+              </div>
+
+              <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-6" data-delay="0.2">
+                <article class="bg-white/5 border border-white/10 rounded-2xl p-7 md:p-8 backdrop-blur-sm">
+                  <h3 class="text-2xl font-display font-bold text-white">Vocal Ultimate Demucs</h3>
+                  <p class="text-gray-300 mt-4 font-sans leading-relaxed">
+                    Ferramenta para separacao de stems de audio, com processamento LOCAL, "concorrente" do Moises, porem de codigo aberto,  com audio de alta qualidade para remix, edicao e estudo de faixas.
+                  </p>
+                  <a
+                    href="https://ultimatevocalremover.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 mt-5 text-brand-yellow hover:text-white transition-colors"
+                  >
+                    Acessar ferramenta
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                </article>
+
+                <article class="bg-white/5 border border-white/10 rounded-2xl p-7 md:p-8 backdrop-blur-sm">
+                  <h3 class="text-2xl font-display font-bold text-white">Google Lyria Real Time</h3>
+                  <p class="text-gray-300 mt-4 font-sans leading-relaxed">
+                    Plataforma de criacao musical em tempo real com IA, permitindo gerar, ajustar e explorar sons dinamicamente para experimentacao e performance.
+                  </p>
+                  <a
+                    href="https://labs.google/fx/tools/music-fx-dj?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 mt-5 text-brand-yellow hover:text-white transition-colors"
+                  >
+                    Acessar ferramenta
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                </article>
+
+                <article class="bg-white/5 border border-white/10 rounded-2xl p-7 md:p-8 backdrop-blur-sm">
+                  <h3 class="text-2xl font-display font-bold text-white">Maestrum</h3>
+                  <p class="text-gray-300 mt-4 font-sans leading-relaxed">
+                    Solucao que substitui instrumentos pela sua mao, traduzindo movimentos em controle musical para tocar e performar com mais expressao ao vivo.
+                  </p>
+                  <a
+                    href="https://maestrum.io/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 mt-5 text-brand-yellow hover:text-white transition-colors"
+                  >
+                    Acessar ferramenta
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M7 17L17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
   
         
-
-        <!-- ==================== PERFORMANCE ==================== -->
-        <section id="performance" class="py-24 pb-32 md:pb-24 bg-[#080808] border-y border-white/5">
-          <div class="container mx-auto px-4 md:px-6">
-            <div class="reveal">
-              <div class="flex flex-col md:flex-row items-end justify-between mb-16">
-                <h2 class="text-4xl md:text-6xl font-display font-bold text-white uppercase tracking-tight max-w-xl leading-[0.9]">
-                  Mini <span class="text-brand-orange">Takes</span>
-                </h2>
-                <p class="text-gray-400 font-sans mt-4 md:mt-0 text-lg md:text-right max-w-sm">
-Clipes do dia a dia que representam Perez                </p>
-              </div>
-            </div>
-
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-              <!-- Card 1 -->
-              <div class="reveal" data-delay="0">
-                <div class="perf-card relative aspect-square bg-gray-900 group overflow-hidden shadow-2xl shadow-brand-red/5">
-                  <video class="perf-video w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500" muted loop playsinline preload="metadata">
-                    <source src="media/videos/crowd1.mp4" type="video/mp4" />
-                  </video>
-                  <div class="perf-overlay absolute inset-0 flex items-center justify-center bg-black/40 transition-opacity duration-300">
-                    <button type="button" class="perf-play w-14 h-14 rounded-full bg-brand-red/90 flex items-center justify-center backdrop-blur-md hover:scale-110 hover:bg-brand-red transition-all duration-300" aria-label="Play video">
-                      <svg class="w-6 h-6 text-white ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-                    </button>
-                  </div>
-                </div>
-              </div>
-              <!-- Card 2 -->
-              <div class="reveal" data-delay="0.1">
-                <div class="perf-card relative aspect-square bg-gray-900 group overflow-hidden shadow-2xl shadow-brand-red/5">
-                  <video class="perf-video w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500 -rotate-90" muted loop playsinline preload="metadata">
-                    <source src="media/videos/crowd2.mp4" type="video/mp4" />
-                  </video>
-                  <div class="perf-overlay absolute inset-0 flex items-center justify-center bg-black/40 transition-opacity duration-300">
-                    <button type="button" class="perf-play w-14 h-14 rounded-full bg-brand-red/90 flex items-center justify-center backdrop-blur-md hover:scale-110 hover:bg-brand-red transition-all duration-300" aria-label="Play video">
-                      <svg class="w-6 h-6 text-white ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-                    </button>
-                  </div>
-                </div>
-              </div>
-              <!-- Card 3 -->
-              <div class="reveal" data-delay="0.2">
-                <div class="perf-card relative aspect-square bg-gray-900 group overflow-hidden shadow-2xl shadow-brand-red/5">
-                  <video class="perf-video w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500" muted loop playsinline preload="metadata">
-                    <source src="media/videos/crowd3.mp4" type="video/mp4" />
-                  </video>
-                  <div class="perf-overlay absolute inset-0 flex items-center justify-center bg-black/40 transition-opacity duration-300">
-                    <button type="button" class="perf-play w-14 h-14 rounded-full bg-brand-red/90 flex items-center justify-center backdrop-blur-md hover:scale-110 hover:bg-brand-red transition-all duration-300" aria-label="Play video">
-                      <svg class="w-6 h-6 text-white ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SETS ==================== -->
-        <section id="sets" class="py-24 bg-[#050505]">
-          <div class="container mx-auto px-4 md:px-6">
-            <div class="reveal">
-              <h2 class="text-4xl md:text-6xl font-display font-bold text-white mb-16 uppercase text-center">
-                Live Sets
-              </h2>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-              <div class="reveal" data-delay="0">
-              <div class="group relative bg-[#111] overflow-hidden">
-              <div class="relative aspect-video">
-                    <iframe
-                      class="w-full h-full"
-                      src="https://www.youtube.com/embed/X7tcA-D3IZA"
-                      title="Primeiro set - YouTube"
-                      frameborder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerpolicy="strict-origin-when-cross-origin"
-                      allowfullscreen
-                    ></iframe>
-                  </div>
-                </div>
-              </div>
-              <div class="reveal" data-delay="0.2">
-              <div class="group relative bg-[#111] overflow-hidden">
-              <div class="relative aspect-video">
-                    <iframe
-                      class="w-full h-full"
-                      src="https://www.youtube.com/embed/zE5Ua-M2teg"
-                      title="Segundo set - YouTube"
-                      frameborder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerpolicy="strict-origin-when-cross-origin"
-                      allowfullscreen
-                    ></iframe>
-                  </div>
-                </div>
-              </div>
-              <div class="reveal" data-delay="0.4">
-                <div class="group relative bg-[#111] overflow-hidden">
-                  <div class="relative aspect-video">
-                    <iframe
-                      class="w-full h-full"
-                      src="https://www.youtube.com/embed/7bGZP1k39PI"
-                      title="Terceiro set - YouTube"
-                      frameborder="0"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerpolicy="strict-origin-when-cross-origin"
-                      allowfullscreen
-                    ></iframe>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== Festa Autoral ==================== -->
-        <section class="py-24 bg-black/95">
-          <div class="container mx-auto px-4 md:px-6">
-            <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-start">
-              <div class="space-y-6">
-                <span class="inline-block px-3 py-1 bg-brand-red/10 text-brand-yellow text-xs font-sans tracking-[0.2em] uppercase">
-                  Festa Autoral
-                </span>
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-white leading-tight">
-                   Evento
-                  <span class="text-brand-red">Farofa do Perez</span>
-                </h2>
-                <div class="space-y-4 max-w-xl">
-                  <p class="font-sans text-base md:text-lg lg:text-xl text-gray-300 leading-relaxed"> A festa autoral Farofa do Perez é voltada completamente a sonoridade dele, com Funk, House, e vibes positivas. A última edição rolou em Minas Gerais e contou com mais de 1.5 mil ingressos vendidos.  </p>
-                  <p class="font-sans text-base md:text-lg lg:text-xl text-gray-300 leading-relaxed">O publico do Perez é fiel, apaixonado e sempre presente. </p> 
-                </div>
-              </div>
-              <div class="reveal md:justify-self-end" data-delay="0.15">
-                <div class="relative max-w-md md:max-w-lg ml-auto">
-                  <div class="absolute -inset-3 border border-brand-red/30 -z-10 translate-x-3 translate-y-3"></div>
-                  <img
-                    src="media/916/farofa_do_perez_small.jpg"
-                    alt="Festa Farofa do Perez"
-                    class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 shadow-2xl shadow-black/60"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== HIGHLIGHTS ==================== -->
-        <section class="py-24 bg-gradient-to-br from-brand-red/25 via-brand-orange/30 to-brand-yellow/25">
-          <div class="container mx-auto px-4 md:px-6">
-            <!-- Bloco Maestrum: vídeo + texto em duas colunas -->
-            <div class="reveal max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center" data-delay="0.3">
-              <!-- Coluna vídeo -->
-              <div class="relative">
-                <div class="absolute -inset-3 md:-inset-4 border border-brand-yellow/30 -z-10 -translate-x-3 translate-y-3"></div>
-                <div class="relative w-full aspect-video shadow-2xl shadow-black/70 overflow-hidden">
-                  <iframe
-                    class="w-full h-full"
-                    src="https://www.youtube.com/embed/8XGvAGfeQHI"
-                    title="Maestrum - Perez"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen
-                  ></iframe>
-                </div>
-              </div>
-
-              <!-- Coluna texto -->
-              <div class="space-y-6 bg-black/30 border border-brand-yellow/50 p-8 md:p-10 md:backdrop-blur-md">
-                <span class="inline-block px-3 py-1 bg-black/40 text-brand-yellow text-xs font-sans tracking-[0.2em] uppercase">
-                  FUTURO
-                </span>
-                <h2 class="text-3xl md:text-4xl lg:text-5xl font-display font-bold text-white leading-tight">
-                  Inventou o  
-                  <span class="text-brand-yellow">Maestrum</span>
-                </h2>
-                <p class="font-sans text-base md:text-lg text-gray-300 leading-relaxed">
-                  Perez acredita muito que o mercado está saturando de apresentações idênticas. Todos tocando na mesma CDJ. Com o aumento da atenção em <i><b>Inteligência Artificial</b></i>, criou um novo jeito de se apresentar. Usando Visão Computacional para controlar elementos da música, como um Maestro, a construção da música se torna muito mais expressiva.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ==================== SOCIAL MEDIA ==================== -->
-        <section id="social" class="py-24 bg-[#0a0a0a] relative overflow-hidden">
-          <div class="absolute top-0 left-0 w-1/2 h-full bg-brand-red/5 blur-[120px] pointer-events-none"></div>
-          
-          <div class="container mx-auto px-4 md:px-6 relative z-10">
-            <div class="reveal">
-              <div class="flex flex-col items-center mb-12">
-                <h2 class="text-4xl md:text-6xl font-display font-bold text-white mb-2 uppercase text-center">
-                  Conecte-se
-                </h2>
-                <div class="h-1 w-12 bg-brand-yellow"></div>
-              </div>
-            </div>
-
-            <div class="reveal" data-delay="0.2">
-              <div class="flex flex-wrap items-center justify-center gap-8 md:gap-12">
-                <!-- Instagram -->
-                <a href="https://www.instagram.com/perezdjj/" target="_blank" rel="noopener noreferrer" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 hover:border-brand-red/50 transition-all duration-300 hover:scale-105">
-                  <div class="w-16 h-16 flex items-center justify-center rounded-full bg-gradient-to-br from-purple-600 via-pink-600 to-orange-500 group-hover:scale-110 transition-transform duration-300">
-                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                    </svg>
-                  </div>
-                  <span class="text-white font-sans text-sm uppercase tracking-wider group-hover:text-brand-red transition-colors">Instagram</span>
-                </a>
-
-                <!-- Spotify -->
-                <a href="https://open.spotify.com/intl-pt/artist/4c7thj2m8N9Aj2IWGsqMpO" target="_blank" rel="noopener noreferrer" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 hover:border-brand-red/50 transition-all duration-300 hover:scale-105">
-                  <div class="w-16 h-16 flex items-center justify-center rounded-full bg-gradient-to-br from-green-500 to-green-600 group-hover:scale-110 transition-transform duration-300">
-                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.42 1.56-.299.421-1.02.599-1.559.3z"/>
-                    </svg>
-                  </div>
-                  <span class="text-white font-sans text-sm uppercase tracking-wider group-hover:text-brand-red transition-colors">Spotify</span>
-                </a>
-
-                <!-- Soundcloud -->
-                <a href="https://soundcloud.com/perezzzzzzz" target="_blank" rel="noopener noreferrer" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 hover:border-brand-red/50 transition-all duration-300 hover:scale-105">
-                  <div class="w-16 h-16 flex items-center justify-center rounded-full bg-gradient-to-br from-orange-500 to-orange-600 group-hover:scale-110 transition-transform duration-300">
-                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M1.175 13.5c-.552 0-1 .448-1 1v5c0 .552.448 1 1 1s1-.448 1-1v-5c0-.552-.448-1-1-1zm2.5 2c-.552 0-1 .448-1 1v3c0 .552.448 1 1 1s1-.448 1-1v-3c0-.552-.448-1-1-1zm2.5-1c-.552 0-1 .448-1 1v4c0 .552.448 1 1 1s1-.448 1-1v-4c0-.552-.448-1-1-1zm2.5-1.5c-.552 0-1 .448-1 1v5.5c0 .552.448 1 1 1s1-.448 1-1V15c0-.552-.448-1-1-1zm2.5-2c-.552 0-1 .448-1 1v7.5c0 .552.448 1 1 1s1-.448 1-1V13c0-.552-.448-1-1-1zm2.5-1.5c-.552 0-1 .448-1 1v9c0 .552.448 1 1 1s1-.448 1-1v-9c0-.552-.448-1-1-1zm2.5-1c-.552 0-1 .448-1 1v10c0 .552.448 1 1 1s1-.448 1-1V12.5c0-.552-.448-1-1-1zm2.5-.5c-.552 0-1 .448-1 1v11c0 .552.448 1 1 1s1-.448 1-1V13c0-.552-.448-1-1-1zm2.5-1.5c-.552 0-1 .448-1 1v12.5c0 .552.448 1 1 1s1-.448 1-1V11.5c0-.552-.448-1-1-1zm2.5-1c-.552 0-1 .448-1 1v13.5c0 .552.448 1 1 1s1-.448 1-1V10.5c0-.552-.448-1-1-1zm2.5-1.5c-.552 0-1 .448-1 1v15c0 .552.448 1 1 1s1-.448 1-1V9c0-.552-.448-1-1-1zm2.5-1c-.552 0-1 .448-1 1v16c0 .552.448 1 1 1s1-.448 1-1V8c0-.552-.448-1-1-1zm2.5-1.5c-.552 0-1 .448-1 1v17.5c0 .552.448 1 1 1s1-.448 1-1V6.5c0-.552-.448-1-1-1zm2.5-1c-.552 0-1 .448-1 1v18.5c0 .552.448 1 1 1s1-.448 1-1V5.5c0-.552-.448-1-1-1zm2.5-1.5c-.552 0-1 .448-1 1v20c0 .552.448 1 1 1s1-.448 1-1V4c0-.552-.448-1-1-1zm2.5-1c-.552 0-1 .448-1 1v21c0 .552.448 1 1 1s1-.448 1-1V3c0-.552-.448-1-1-1zm2.5-1.5c-.552 0-1 .448-1 1v22.5c0 .552.448 1 1 1s1-.448 1-1V1.5c0-.552-.448-1-1-1z"/>
-                    </svg>
-                  </div>
-                  <span class="text-white font-sans text-sm uppercase tracking-wider group-hover:text-brand-red transition-colors">Soundcloud</span>
-                </a>
-
-                <!-- Youtube -->
-                <a href="https://www.youtube.com/@HenriquePerezGomes" target="_blank" rel="noopener noreferrer" class="group flex flex-col items-center gap-4 p-6 rounded-lg border border-white/10 bg-white/5 hover:bg-white/10 hover:border-brand-red/50 transition-all duration-300 hover:scale-105">
-                  <div class="w-16 h-16 flex items-center justify-center rounded-full bg-gradient-to-br from-red-600 to-red-700 group-hover:scale-110 transition-transform duration-300">
-                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                      <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                    </svg>
-                  </div>
-                  <span class="text-white font-sans text-sm uppercase tracking-wider group-hover:text-brand-red transition-colors">Youtube</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
 
         <!-- ==================== FUTURE ==================== -->
         <!-- <section id="future" class="py-24 bg-[#0f0f0f]">
@@ -717,54 +884,12 @@ Clipes do dia a dia que representam Perez                </p>
           </div>
         </section> -->
 
-        <!-- ==================== CONTACT ==================== -->
-        <section id="contact" class="py-32 relative bg-black overflow-hidden flex flex-col items-center justify-center min-h-[70vh]">
-          <!-- Dynamic Gradient Background -->
-          <div class="absolute inset-0 bg-gradient-to-tr from-brand-wine via-black to-brand-green opacity-20"></div>
-          <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-red/10 via-black to-black"></div>
-
-          <div class="container mx-auto px-4 md:px-6 relative z-10 text-center">
-            <div class="reveal">
-              <h2 class="text-5xl md:text-8xl font-display font-bold text-white mb-8 uppercase tracking-tighter leading-none">
-                Vamos Fazer <br />
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-red to-brand-orange">
-                  História
-                </span>
-              </h2>
-            </div>
-
-            <div class="reveal" data-delay="0.2">
-              <p class="font-sans text-xl md:text-2xl text-gray-400 mb-12 max-w-2xl mx-auto font-light">
-                <!-- Datas para o próximo ano estão esgotando. Entre em contato para garantir seu role. -->
-              </p>
-            </div>
-
-            <div class="reveal" data-delay="0.4">
-              <div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-16">
-                <a href="https://wa.me/35988830805?text=olá%20perez!%20quero%20te%20contratar" target="_blank" rel="noopener noreferrer" class="w-full md:w-auto px-10 py-5 bg-brand-red text-white font-display font-bold text-xl uppercase tracking-wider hover:bg-white hover:text-brand-red transition-all duration-300 flex items-center justify-center gap-3">
-          Contrate
-                </a>
-                <a href="https://instagram.com/perezdjj" target="_blank" rel="noopener noreferrer" class="w-full md:w-auto px-10 py-5 border border-white text-white font-display font-bold text-xl uppercase tracking-wider hover:bg-white hover:text-black transition-all duration-300 flex items-center justify-center gap-3">
-                  Instagram
-                </a>
-              </div>
-            </div>
-
-            <div class="reveal" data-delay="0.6">
-              <div class="flex items-center justify-center gap-8 text-gray-500">
-
-                <span class="font-display text-sm uppercase tracking-widest">&copy; 2026 Perez</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
       </main>
 
       <!-- Sticky Mobile CTA -->
       <div id="sticky-cta" class="sticky-cta fixed bottom-6 left-1/2 z-40 w-[90%] md:w-auto">
-        <a href="https://wa.me/35988830805?text=olá%20perez!%20quero%20te%20contratar" target="_blank" rel="noopener noreferrer" class="w-full md:w-auto px-8 py-4 bg-brand-red/90 backdrop-blur-md text-white font-display font-bold text-lg uppercase tracking-wide shadow-2xl hover:bg-brand-red transition-colors rounded-full border border-white/10 flex items-center justify-center">
-          Contrate
+        <a href="https://wa.me/35988830805?text=olá%20perez!" target="_blank" rel="noopener noreferrer" class="w-full md:w-auto px-8 py-4 bg-brand-red/90 backdrop-blur-md text-white font-display font-bold text-lg uppercase tracking-wide shadow-2xl hover:bg-brand-red transition-colors rounded-full border border-white/10 flex items-center justify-center">
+          Contactar
         </a>
       </div>
 
